@@ -115,7 +115,7 @@ Nach langjähriger Praxis in Industrie (Montage, Metall, Instandhaltung) und im 
       <br><b>SQL Server</b>
     </td>
     <td align="center" width="96">
-      <img src="https://upload.wikimedia.org/wikipedia/commons/3/34/Microsoft_Office_Excel_%282019%E2%80%93present%29.svg" width="48" height="48" alt="Excel" />
+      <img src="https://img.icons8.com/color/48/microsoft-excel-2019--v1.png" width="48" height="48" alt="Excel" />
       <br><b>Excel</b>
     </td>
     <td align="center" width="96">
