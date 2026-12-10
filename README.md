@@ -4,14 +4,14 @@
 ### 📊 BI & Data Analytics Specialist (Power BI · DAX · Microsoft Fabric · SQL · Excel)
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Vernetzen-0A66C2?style=for-the-badge&logo=linkedin)](https://www.linkedin.com/in/alexander-fritzler-214628356/)
-[![Power BI](https://img.shields.io/badge/Power_BI-DAX_·_Power_Query-F2C811?style=for-the-badge&logo=powerbi&logoColor=black)](https://github.com/alefritz19/PowerBI-Supermarkt-Analytics)
 [![Microsoft Fabric](https://img.shields.io/badge/Microsoft_Fabric-Lakehouse_·_Direct_Lake-0078D4?style=for-the-badge&logo=microsoft&logoColor=white)](https://github.com/alefritz19/Supermarkt-Medallion-Lakehouse-Fabric)
+[![Power BI](https://img.shields.io/badge/Power_BI-DAX_·_Power_Query-F2C811?style=for-the-badge&logo=powerbi&logoColor=black)](https://github.com/alefritz19/PowerBI-Supermarkt-Analytics)
 [![SQL](https://img.shields.io/badge/SQL-T--SQL_·_SQL_Server-CC2927?style=for-the-badge&logo=microsoftsqlserver&logoColor=white)](https://github.com/alefritz19/sql-analyst-toolkit)
 [![E-Mail](https://img.shields.io/badge/E--Mail-Kontakt-red?style=for-the-badge&logo=gmail)](mailto:alefritz19@gmail.com)
-[![Standort](https://img.shields.io/badge/Standort-Region_Heilbronn_/_Crailsheim-lightgrey?style=for-the-badge&logo=googlemaps)](https://maps.google.com)
+![Standort](https://img.shields.io/badge/Standort-Region_Heilbronn_/_Crailsheim-lightgrey?style=for-the-badge&logo=googlemaps)
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=19&duration=3000&pause=1000&color=F2C811&center=true&vCenter=true&width=800&lines=Power+BI+%26+DAX+%E2%80%93+KPI-Reporting+f%C3%BCr+Fachbereiche;Microsoft+Fabric+%E2%80%93+Lakehouse+%26+Direct+Lake;SQL-Analysen%2C+Datenmodellierung+%26+Datenqualit%C3%A4t;Sternschema+nach+Kimball+%26+Semantic+Layer" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=19&duration=3000&pause=1000&color=F2C811&center=true&vCenter=true&width=800&lines=Microsoft+Fabric+%E2%80%93+Lakehouse+%26+Direct+Lake;Power+BI+%26+DAX+%E2%80%93+KPI-Reporting+f%C3%BCr+Fachbereiche;SQL-Analysen%2C+Datenmodellierung+%26+Datenqualit%C3%A4t;Sternschema+nach+Kimball+%26+Semantic+Layer" alt="Typing SVG" />
 </p>
 
 </div>
@@ -34,19 +34,9 @@ Nach langjähriger Praxis in Industrie (Montage, Metall, Instandhaltung) und im 
 
 ## 📊 BI- & Analytics-Portfolio
 
-### 1. 📊 [Supermarkt Retail Analytics — End-to-End Power BI Lösung](https://github.com/alefritz19/PowerBI-Supermarkt-Analytics)
-> **Power BI · DAX · Power Query (M) · Kimball-Sternschema (6 Dimensionen · 2 Faktentabellen) · Semantic Layer**
+> 💡 **Hinweis zu den Projekten 1–3:** Diese drei Repositories bilden eine zusammenhängende **End-to-End-Retail-Fallstudie (`FrischMarkt GmbH`, ~755.000 Transaktionszeilen)** – von der Datenplattform auf Microsoft Fabric über das Power-BI-Sternschema bis zur T-SQL-Analysebibliothek.
 
-* **Fokus:** Performantes Datenmodell nach Ralph Kimball als Schnittstelle zwischen Data Warehouse und Fachbereich – Grundlage für KPI-Reporting und Management-Dashboards.
-* **Kernbestandteile:**
-  * ⭐ **Sternschema-Modellierung:** Saubere Trennung von Fakten (`fct_verkaeufe`, `fct_abschreibungen`) und Dimensionen (`dim_produkt`, `dim_kunde`, `dim_filiale`, `dim_datum`, `dim_mitarbeiter`, `dim_aktionen`) mit `1:n`-Kardinalität.
-  * 🧮 **DAX-Bibliothek & Report-Spezifikationen:** Kennzahlen und Berichtsanforderungen für die Fachbereiche.
-  * ⚡ **Power Query (M) & VertiPaq-Optimierung:** Vorgelagerte Transformationen und speichereffiziente Spaltenmodellierung für schnelle Abfragen auf ~755.000 Transaktionszeilen.
-* 🔗 **Repository:** [alefritz19/PowerBI-Supermarkt-Analytics ➔](https://github.com/alefritz19/PowerBI-Supermarkt-Analytics)
-
----
-
-### 2. ⚙️ [Medallion-Lakehouse auf Microsoft Fabric & Power BI Direct Lake](https://github.com/alefritz19/Supermarkt-Medallion-Lakehouse-Fabric)
+### 1. ⚙️ [Medallion-Lakehouse auf Microsoft Fabric & Power BI Direct Lake](https://github.com/alefritz19/Supermarkt-Medallion-Lakehouse-Fabric)
 > **Microsoft Fabric: OneLake · Lakehouse · Fabric Warehouse (T-SQL) · Power BI Direct Lake (Bronze ➔ Silver ➔ Gold)**
 
 * **Fokus:** Überführung operativer Transaktionsdaten (~755.000 Positionen) in eine moderne Lakehouse-Infrastruktur auf Microsoft Fabric – mit direkter Anbindung an Power BI.
@@ -55,6 +45,18 @@ Nach langjähriger Praxis in Industrie (Montage, Metall, Instandhaltung) und im 
   * 🏛️ **Gold Layer (Fabric Data Warehouse):** `CTAS`-Aggregationen, dimensionale Views und Stored Procedures in T-SQL.
   * 🚀 **Power BI Direct Lake:** Semantisches Modell direkt auf Delta-Parquet-Dateien im OneLake – ohne Datenkopien oder Import-Latenzen.
 * 🔗 **Repository:** [alefritz19/Supermarkt-Medallion-Lakehouse-Fabric ➔](https://github.com/alefritz19/Supermarkt-Medallion-Lakehouse-Fabric)
+
+---
+
+### 2. 📊 [Supermarkt Retail Analytics — End-to-End Power BI Lösung](https://github.com/alefritz19/PowerBI-Supermarkt-Analytics)
+> **Power BI · DAX · Power Query (M) · Kimball-Sternschema (6 Dimensionen · 2 Faktentabellen) · Semantic Layer**
+
+* **Fokus:** Performantes Datenmodell nach Ralph Kimball als Schnittstelle zwischen Data Warehouse und Fachbereich – Grundlage für KPI-Reporting und Management-Dashboards.
+* **Kernbestandteile:**
+  * ⭐ **Sternschema-Modellierung:** Saubere Trennung von Fakten (`fct_verkaeufe`, `fct_abschreibungen`) und Dimensionen (`dim_produkt`, `dim_kunde`, `dim_filiale`, `dim_datum`, `dim_mitarbeiter`, `dim_aktionen`) mit `1:n`-Kardinalität.
+  * 🧮 **DAX-Bibliothek & Report-Spezifikationen:** Kennzahlen, Executive Dashboard Screenshots und PDF-Report für die Fachbereiche.
+  * ⚡ **Power Query (M) & VertiPaq-Optimierung:** Vorgelagerte Transformationen und speichereffiziente Spaltenmodellierung für schnelle Abfragen.
+* 🔗 **Repository:** [alefritz19/PowerBI-Supermarkt-Analytics ➔](https://github.com/alefritz19/PowerBI-Supermarkt-Analytics)
 
 ---
 
@@ -83,7 +85,7 @@ Nach langjähriger Praxis in Industrie (Montage, Metall, Instandhaltung) und im 
 ---
 
 ### 5. ✅ [Datenqualitäts-Plattform für reale Open Data](https://github.com/alefritz19/data_quality_platform)
-> **Python · DuckDB · Parquet · zweistufige Qualitätsprüfung (Regeln + Isolation Forest)**
+> **Python · DuckDB · Parquet · zweistufige Qualitätsprüfung (Regeln + Isolation Forest) · CI mit pytest**
 
 * **Fokus:** Datenqualität & nachvollziehbare Prüfprotokolle für reale Open-Data-Quellen (SMARD, DWD).
 * 🔗 **Repository:** [alefritz19/data_quality_platform ➔](https://github.com/alefritz19/data_quality_platform)
@@ -111,7 +113,7 @@ Nach langjähriger Praxis in Industrie (Montage, Metall, Instandhaltung) und im 
       <br><b>MS Fabric</b>
     </td>
     <td align="center" width="96">
-      <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/microsoftsqlserver/microsoftsqlserver-plain-wordmark.svg" width="48" height="48" alt="SQL Server" />
+      <img src="https://img.icons8.com/color/48/microsoft-sql-server.png" width="48" height="48" alt="SQL Server" />
       <br><b>SQL Server</b>
     </td>
     <td align="center" width="96">
@@ -133,6 +135,14 @@ Nach langjähriger Praxis in Industrie (Montage, Metall, Instandhaltung) und im 
 * **⚙️ Microsoft Fabric:** OneLake · Lakehouse · Fabric Data Warehouse (T-SQL) · Notebooks · Medallion-Architektur (Bronze / Silver / Gold)
 * **🏛️ SQL & Datenmodellierung:** Microsoft SQL Server · T-SQL · Sternschema nach Kimball · CTEs & Fensterfunktionen · Referenzintegrität & Datenabstimmung · Datenqualität
 * **🧰 Weitere Werkzeuge:** Python (Datenanalyse-Grundlagen) · PySpark · Git & GitHub · VS Code · Snowflake · Databricks
+
+---
+
+## 🏅 Weiterbildung & Badges
+
+* 🎓 **Codecademy:** Business Intelligence Data Analyst Career Path · Data Engineer Career Path
+* 🧱 **Databricks Academy:** [Accreditation – Databricks Fundamentals ➔](https://credentials.databricks.com/59508dd3-5419-40e9-8d35-8005850f3bc6#acc.mKVqU5LG)
+* ❄️ **Snowflake Hands-On Essentials:** [Data Warehousing Workshop ➔](https://achieve.snowflake.com/39919e7c-4de3-46d3-80a5-de041ca1ffc5) · [Collaboration, Marketplace & Cost Estimation Workshop ➔](https://achieve.snowflake.com/08fa3f9a-ca45-4ae0-9bb0-d869233af4ff#acc.sX9QkHTd)
 
 ---
 
